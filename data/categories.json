@@ -6,13 +6,13 @@
       "name" : "expected:<-10> but was:<-9>",
       "children" : [ {
         "name" : "subtract",
-        "uid" : "7b5e1d199302dd81",
+        "uid" : "cbb52ccc486c57f8",
         "parentUid" : "632776af227c200a22f287b0bf382b90",
         "status" : "failed",
         "time" : {
-          "start" : 1794109512430,
-          "stop" : 1794109512443,
-          "duration" : 13
+          "start" : 1794715803986,
+          "stop" : 1794715804002,
+          "duration" : 16
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -22,12 +22,12 @@
       "name" : "expected:<200> but was:<199>",
       "children" : [ {
         "name" : "multiply",
-        "uid" : "afd35af81c316467",
+        "uid" : "bc1e5bd3c75a3ad2",
         "parentUid" : "5bb1f4d635459a0cf51efe675d330c69",
         "status" : "failed",
         "time" : {
-          "start" : 1794109512514,
-          "stop" : 1794109512515,
+          "start" : 1794715804097,
+          "stop" : 1794715804098,
           "duration" : 1
         },
         "flaky" : false,
@@ -38,13 +38,13 @@
       "name" : "Más servicios",
       "children" : [ {
         "name" : "user can navigate and search results on Movistar.com",
-        "uid" : "e70854d58ec44eb8",
+        "uid" : "39818a25e080e823",
         "parentUid" : "97bf60928a1e281b1a17627c2eba1b63",
         "status" : "failed",
         "time" : {
-          "start" : 1794109518556,
-          "stop" : 1794109523564,
-          "duration" : 5008
+          "start" : 1794715815425,
+          "stop" : 1794715823479,
+          "duration" : 8054
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -54,13 +54,13 @@
       "name" : ": expected: >= 1, actual: 0, collection: #res .g\nElements: []",
       "children" : [ {
         "name" : "user can search Shopery",
-        "uid" : "3c458d1a41e65603",
+        "uid" : "2de81ee2f97a380b",
         "parentUid" : "64e24936b240c336ba0fd72fb561f22a",
         "status" : "failed",
         "time" : {
-          "start" : 1794109523566,
-          "stop" : 1794109529106,
-          "duration" : 5540
+          "start" : 1794715823481,
+          "stop" : 1794715830419,
+          "duration" : 6938
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -70,13 +70,13 @@
       "name" : "Element not found {By.xpath: //*[@id='onetrust-pc-sdk']/div[3]/div[1]/div/button[1]}\nExpected: visible or transparent",
       "children" : [ {
         "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
-        "uid" : "dc6f1eb6e5395c26",
+        "uid" : "371a4e8cb6ec95d7",
         "parentUid" : "5196d7212d9838bb2f3d7398bc007069",
         "status" : "failed",
         "time" : {
-          "start" : 1794109529109,
-          "stop" : 1794109537508,
-          "duration" : 8399
+          "start" : 1794715830423,
+          "stop" : 1794715837474,
+          "duration" : 7051
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -86,13 +86,13 @@
       "name" : "1 expectation failed.\nExpected status code <200> but was <429>.\n",
       "children" : [ {
         "name" : "User calls web service to get a book by it's ISBN",
-        "uid" : "b8e8b9ccf4c23bcb",
+        "uid" : "e333b85c85476caa",
         "parentUid" : "e6d753ce839107360ae36df50f331666",
         "status" : "failed",
         "time" : {
-          "start" : 1794109537523,
-          "stop" : 1794109538794,
-          "duration" : 1271
+          "start" : 1794715837493,
+          "stop" : 1794715839253,
+          "duration" : 1760
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -103,64 +103,64 @@
   }, {
     "name" : "Test defects",
     "children" : [ {
-      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm7aw5e', ip: '10.1.0.119', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1017-azure', java.version: '11.0.32.1'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://google.es\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5581d3b380aa <unknown>\n#1 0x5581d346b875 <unknown>\n#2 0x5581d349be86 <unknown>\n#3 0x5581d3499d44 <unknown>\n#4 0x5581d34d9f51 <unknown>\n#5 0x5581d34d99fc <unknown>\n#6 0x5581d34a4a07 <unknown>\n#7 0x5581d34a3d1e <unknown>\n#8 0x5581d34a47f1 <unknown>\n#9 0x5581d3afac5c <unknown>\n#10 0x5581d3af9475 <unknown>\n#11 0x5581d3ae47f8 <unknown>\n#12 0x5581d3afa0ca <unknown>\n#13 0x5581d3acd3f9 <unknown>\n#14 0x5581d3b22848 <unknown>\n#15 0x5581d3b229e5 <unknown>\n#16 0x5581d3b36a43 <unknown>\n#17 0x7f10c389cb84 <unknown>\n#18 0x7f10c3929ecc <unknown>\n",
+      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://google.es\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5e9e4666bcaa <unknown>\n#1 0x5e9e45f9fcc5 <unknown>\n#2 0x5e9e45fd39d6 <unknown>\n#3 0x5e9e45fd1894 <unknown>\n#4 0x5e9e460128da <unknown>\n#5 0x5e9e45fdc557 <unknown>\n#6 0x5e9e45fdb86e <unknown>\n#7 0x5e9e45fdc341 <unknown>\n#8 0x5e9e4662e79c <unknown>\n#9 0x5e9e4662cfcd <unknown>\n#10 0x5e9e46617df5 <unknown>\n#11 0x5e9e4662dc0a <unknown>\n#12 0x5e9e46600b99 <unknown>\n#13 0x5e9e46656318 <unknown>\n#14 0x5e9e466564b5 <unknown>\n#15 0x5e9e4666a633 <unknown>\n#16 0x7119506abe6b <unknown>\n#17 0x71195073f55c <unknown>\n",
       "children" : [ {
         "name" : "user can search XBOX",
-        "uid" : "6ac642dbc93eff9d",
-        "parentUid" : "2793e20da99b79df2dde5c716adb002d",
+        "uid" : "4f771122a2d70f73",
+        "parentUid" : "66549ffe2bd882c5282dd9937324d99c",
         "status" : "broken",
         "time" : {
-          "start" : 1794109515712,
-          "stop" : 1794109518043,
-          "duration" : 2331
+          "start" : 1794715809064,
+          "stop" : 1794715814841,
+          "duration" : 5777
         },
         "flaky" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "2793e20da99b79df2dde5c716adb002d"
+      "uid" : "66549ffe2bd882c5282dd9937324d99c"
     }, {
-      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm7aw5e', ip: '10.1.0.119', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1017-azure', java.version: '11.0.32.1'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://www.xbox.com/es-ES/\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5556f955d0aa <unknown>\n#1 0x5556f8e90875 <unknown>\n#2 0x5556f8ec0e86 <unknown>\n#3 0x5556f8ebed44 <unknown>\n#4 0x5556f8efef51 <unknown>\n#5 0x5556f8efe9fc <unknown>\n#6 0x5556f8ec9a07 <unknown>\n#7 0x5556f8ec8d1e <unknown>\n#8 0x5556f8ec97f1 <unknown>\n#9 0x5556f951fc5c <unknown>\n#10 0x5556f951e475 <unknown>\n#11 0x5556f95097f8 <unknown>\n#12 0x5556f951f0ca <unknown>\n#13 0x5556f94f23f9 <unknown>\n#14 0x5556f9547848 <unknown>\n#15 0x5556f95479e5 <unknown>\n#16 0x5556f955ba43 <unknown>\n#17 0x7fde0849cb84 <unknown>\n#18 0x7fde08529ecc <unknown>\n",
+      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://www.xbox.com/es-ES/\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x572eaa5e7caa <unknown>\n#1 0x572ea9f1bcc5 <unknown>\n#2 0x572ea9f4f9d6 <unknown>\n#3 0x572ea9f4d894 <unknown>\n#4 0x572ea9f8e8da <unknown>\n#5 0x572ea9f58557 <unknown>\n#6 0x572ea9f5786e <unknown>\n#7 0x572ea9f58341 <unknown>\n#8 0x572eaa5aa79c <unknown>\n#9 0x572eaa5a8fcd <unknown>\n#10 0x572eaa593df5 <unknown>\n#11 0x572eaa5a9c0a <unknown>\n#12 0x572eaa57cb99 <unknown>\n#13 0x572eaa5d2318 <unknown>\n#14 0x572eaa5d24b5 <unknown>\n#15 0x572eaa5e6633 <unknown>\n#16 0x76ac530abe6b <unknown>\n#17 0x76ac5313f55c <unknown>\n",
       "children" : [ {
         "name" : "user can search XBOX",
-        "uid" : "6662ffbe65245099",
-        "parentUid" : "da25580accd535bcaff32fb730995c09",
+        "uid" : "9013aa17af84e25d",
+        "parentUid" : "9e05c7399b9f868c1c33b41c43bbe3f2",
         "status" : "broken",
         "time" : {
-          "start" : 1794109518156,
-          "stop" : 1794109518396,
-          "duration" : 240
+          "start" : 1794715814982,
+          "stop" : 1794715815241,
+          "duration" : 259
         },
         "flaky" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "da25580accd535bcaff32fb730995c09"
+      "uid" : "9e05c7399b9f868c1c33b41c43bbe3f2"
     }, {
-      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm7aw5e', ip: '10.1.0.119', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1017-azure', java.version: '11.0.32.1'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://shopery.com\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x55d3a19250aa <unknown>\n#1 0x55d3a1258875 <unknown>\n#2 0x55d3a1288e86 <unknown>\n#3 0x55d3a1286d44 <unknown>\n#4 0x55d3a12c6f51 <unknown>\n#5 0x55d3a12c69fc <unknown>\n#6 0x55d3a1291a07 <unknown>\n#7 0x55d3a1290d1e <unknown>\n#8 0x55d3a12917f1 <unknown>\n#9 0x55d3a18e7c5c <unknown>\n#10 0x55d3a18e6475 <unknown>\n#11 0x55d3a18d17f8 <unknown>\n#12 0x55d3a18e70ca <unknown>\n#13 0x55d3a18ba3f9 <unknown>\n#14 0x55d3a190f848 <unknown>\n#15 0x55d3a190f9e5 <unknown>\n#16 0x55d3a1923a43 <unknown>\n#17 0x7f3e7fc9cb84 <unknown>\n#18 0x7f3e7fd29ecc <unknown>\n",
+      "name" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://shopery.com\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5667cb787caa <unknown>\n#1 0x5667cb0bbcc5 <unknown>\n#2 0x5667cb0ef9d6 <unknown>\n#3 0x5667cb0ed894 <unknown>\n#4 0x5667cb12e8da <unknown>\n#5 0x5667cb0f8557 <unknown>\n#6 0x5667cb0f786e <unknown>\n#7 0x5667cb0f8341 <unknown>\n#8 0x5667cb74a79c <unknown>\n#9 0x5667cb748fcd <unknown>\n#10 0x5667cb733df5 <unknown>\n#11 0x5667cb749c0a <unknown>\n#12 0x5667cb71cb99 <unknown>\n#13 0x5667cb772318 <unknown>\n#14 0x5667cb7724b5 <unknown>\n#15 0x5667cb786633 <unknown>\n#16 0x73c8e5eabe6b <unknown>\n#17 0x73c8e5f3f55c <unknown>\n",
       "children" : [ {
         "name" : "user can search Shopery",
-        "uid" : "20ef9d80cbbac499",
-        "parentUid" : "12bf2dc2b12ed917b3c707a8885a0183",
+        "uid" : "5d443a1c8d94ba91",
+        "parentUid" : "9b912aa70c2b99b043f2f87e506e5835",
         "status" : "broken",
         "time" : {
-          "start" : 1794109518405,
-          "stop" : 1794109518551,
-          "duration" : 146
+          "start" : 1794715815249,
+          "stop" : 1794715815419,
+          "duration" : 170
         },
         "flaky" : false,
         "parameters" : [ ]
       } ],
-      "uid" : "12bf2dc2b12ed917b3c707a8885a0183"
+      "uid" : "9b912aa70c2b99b043f2f87e506e5835"
     }, {
       "name" : "Posición fuera de rango",
       "children" : [ {
         "name" : "Search on Google",
-        "uid" : "22b4f3ba1e0cba1b",
+        "uid" : "e874dd89e25ccad2",
         "parentUid" : "2b06b224a045b85c438154a7ccfb4af4",
         "status" : "broken",
         "time" : {
-          "start" : 1794109538796,
-          "stop" : 1794109540221,
-          "duration" : 1425
+          "start" : 1794715839256,
+          "stop" : 1794715840833,
+          "duration" : 1577
         },
         "flaky" : false,
         "parameters" : [ ]

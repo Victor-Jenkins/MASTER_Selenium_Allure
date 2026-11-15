@@ -1,161 +1,161 @@
 [ {
-  "uid" : "b8e8b9ccf4c23bcb",
+  "uid" : "e333b85c85476caa",
   "name" : "User calls web service to get a book by it's ISBN",
   "time" : {
-    "start" : 1794109537523,
-    "stop" : 1794109538794,
-    "duration" : 1271
+    "start" : 1794715837493,
+    "stop" : 1794715839253,
+    "duration" : 1760
   },
   "status" : "failed",
   "severity" : "normal"
 }, {
-  "uid" : "3b8a297dcb6ae47",
-  "name" : "Rest Call GET",
+  "uid" : "e874dd89e25ccad2",
+  "name" : "Search on Google",
   "time" : {
-    "start" : 1794109540226,
-    "stop" : 1794109541467,
-    "duration" : 1241
+    "start" : 1794715839256,
+    "stop" : 1794715840833,
+    "duration" : 1577
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "cbb52ccc486c57f8",
+  "name" : "subtract",
+  "time" : {
+    "start" : 1794715803986,
+    "stop" : 1794715804002,
+    "duration" : 16
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "39818a25e080e823",
+  "name" : "user can navigate and search results on Movistar.com",
+  "time" : {
+    "start" : 1794715815425,
+    "stop" : 1794715823479,
+    "duration" : 8054
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "5d443a1c8d94ba91",
+  "name" : "user can search Shopery",
+  "time" : {
+    "start" : 1794715815249,
+    "stop" : 1794715815419,
+    "duration" : 170
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "aaef8719a7436061",
+  "name" : "Sum of two",
+  "time" : {
+    "start" : 1794715837478,
+    "stop" : 1794715837479,
+    "duration" : 1
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "5be9bf046c7a46be",
+  "uid" : "bc1e5bd3c75a3ad2",
+  "name" : "multiply",
+  "time" : {
+    "start" : 1794715804097,
+    "stop" : 1794715804098,
+    "duration" : 1
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "4f771122a2d70f73",
+  "name" : "user can search XBOX",
+  "time" : {
+    "start" : 1794715809064,
+    "stop" : 1794715814841,
+    "duration" : 5777
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "61cfebfa43e3acb",
+  "name" : "Rest Call GET",
+  "time" : {
+    "start" : 1794715840835,
+    "stop" : 1794715841861,
+    "duration" : 1026
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "3531a106f5636834",
   "name" : "Rest Call POST",
   "time" : {
-    "start" : 1794109541468,
-    "stop" : 1794109541468,
+    "start" : 1794715841862,
+    "stop" : 1794715841862,
     "duration" : 0
   },
   "status" : "unknown",
   "severity" : "normal"
 }, {
-  "uid" : "dc6f1eb6e5395c26",
-  "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
-  "time" : {
-    "start" : 1794109529109,
-    "stop" : 1794109537508,
-    "duration" : 8399
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "9fb03ed60ce7ce04",
+  "uid" : "4d06765f453784bd",
   "name" : "sum",
   "time" : {
-    "start" : 1794109512512,
-    "stop" : 1794109512512,
+    "start" : 1794715804094,
+    "stop" : 1794715804094,
     "duration" : 0
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "20ef9d80cbbac499",
-  "name" : "user can search Shopery",
-  "time" : {
-    "start" : 1794109518405,
-    "stop" : 1794109518551,
-    "duration" : 146
-  },
-  "status" : "broken",
-  "severity" : "normal"
-}, {
-  "uid" : "3c458d1a41e65603",
-  "name" : "user can search Shopery",
-  "time" : {
-    "start" : 1794109523566,
-    "stop" : 1794109529106,
-    "duration" : 5540
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "ff590e87e3c06460",
-  "name" : "Sum of two",
-  "time" : {
-    "start" : 1794109537517,
-    "stop" : 1794109537518,
-    "duration" : 1
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "22b4f3ba1e0cba1b",
-  "name" : "Search on Google",
-  "time" : {
-    "start" : 1794109538796,
-    "stop" : 1794109540221,
-    "duration" : 1425
-  },
-  "status" : "broken",
-  "severity" : "normal"
-}, {
-  "uid" : "33a295d7bcb7bb50",
-  "name" : "Sum of two",
-  "time" : {
-    "start" : 1794109537519,
-    "stop" : 1794109537520,
-    "duration" : 1
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "6ac642dbc93eff9d",
+  "uid" : "9013aa17af84e25d",
   "name" : "user can search XBOX",
   "time" : {
-    "start" : 1794109515712,
-    "stop" : 1794109518043,
-    "duration" : 2331
+    "start" : 1794715814982,
+    "stop" : 1794715815241,
+    "duration" : 259
   },
   "status" : "broken",
   "severity" : "normal"
 }, {
-  "uid" : "e70854d58ec44eb8",
-  "name" : "user can navigate and search results on Movistar.com",
-  "time" : {
-    "start" : 1794109518556,
-    "stop" : 1794109523564,
-    "duration" : 5008
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "7b5e1d199302dd81",
-  "name" : "subtract",
-  "time" : {
-    "start" : 1794109512430,
-    "stop" : 1794109512443,
-    "duration" : 13
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "385089be0bcd4ca6",
+  "uid" : "46f8fe8403dbd983",
   "name" : "Sum of two",
   "time" : {
-    "start" : 1794109537512,
-    "stop" : 1794109537513,
-    "duration" : 1
+    "start" : 1794715837484,
+    "stop" : 1794715837486,
+    "duration" : 2
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "afd35af81c316467",
-  "name" : "multiply",
+  "uid" : "371a4e8cb6ec95d7",
+  "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
   "time" : {
-    "start" : 1794109512514,
-    "stop" : 1794109512515,
-    "duration" : 1
+    "start" : 1794715830423,
+    "stop" : 1794715837474,
+    "duration" : 7051
   },
   "status" : "failed",
   "severity" : "normal"
 }, {
-  "uid" : "6662ffbe65245099",
-  "name" : "user can search XBOX",
+  "uid" : "2de81ee2f97a380b",
+  "name" : "user can search Shopery",
   "time" : {
-    "start" : 1794109518156,
-    "stop" : 1794109518396,
-    "duration" : 240
+    "start" : 1794715823481,
+    "stop" : 1794715830419,
+    "duration" : 6938
   },
-  "status" : "broken",
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "b199942eb7f8855b",
+  "name" : "Sum of two",
+  "time" : {
+    "start" : 1794715837488,
+    "stop" : 1794715837490,
+    "duration" : 2
+  },
+  "status" : "passed",
   "severity" : "normal"
 } ]
