@@ -1,12 +1,12 @@
 {
-  "uid" : "39818a25e080e823",
+  "uid" : "9c2e155b1ccf8146",
   "name" : "user can navigate and search results on Movistar.com",
   "fullName" : "Check the Movistar.com: user can navigate and search results on Movistar.com",
   "historyId" : "dff912af21051c66ef4ae5f209a86ca1",
   "time" : {
-    "start" : 1794715815425,
-    "stop" : 1794715823479,
-    "duration" : 8054
+    "start" : 1795321729134,
+    "stop" : 1795321733634,
+    "duration" : 4500
   },
   "status" : "failed",
   "statusMessage" : "Más servicios",
@@ -15,8 +15,8 @@
   "beforeStages" : [ {
     "name" : "Hooks.setup()",
     "time" : {
-      "start" : 1794715815425,
-      "stop" : 1794715815425,
+      "start" : 1795321729135,
+      "stop" : 1795321729135,
       "duration" : 0
     },
     "status" : "passed",
@@ -35,17 +35,17 @@
     "steps" : [ {
       "name" : "Given  an open browser with Movistar.com",
       "time" : {
-        "start" : 1794715815426,
-        "stop" : 1794715823249,
-        "duration" : 7823
+        "start" : 1795321729135,
+        "stop" : 1795321733402,
+        "duration" : 4267
       },
       "status" : "passed",
       "steps" : [ {
         "name" : "$(open) https://www.movistar.es/particulares/movistarplus/",
         "time" : {
-          "start" : 1794715815426,
-          "stop" : 1794715822748,
-          "duration" : 7322
+          "start" : 1795321729135,
+          "stop" : 1795321732902,
+          "duration" : 3767
         },
         "status" : "passed",
         "steps" : [ ],
@@ -65,9 +65,9 @@
     }, {
       "name" : "When  Complete input with \"Hola Carlos :).\" and check cookies",
       "time" : {
-        "start" : 1794715823249,
-        "stop" : 1794715823476,
-        "duration" : 227
+        "start" : 1795321733403,
+        "stop" : 1795321733633,
+        "duration" : 230
       },
       "status" : "failed",
       "statusMessage" : "Más servicios",
@@ -75,9 +75,9 @@
       "steps" : [ {
         "name" : "$(By.xpath: //*[@id='onetrust-pc-btn-handler']) is displayed()",
         "time" : {
-          "start" : 1794715823387,
-          "stop" : 1794715823460,
-          "duration" : 73
+          "start" : 1795321733587,
+          "stop" : 1795321733621,
+          "duration" : 34
         },
         "status" : "passed",
         "steps" : [ ],
@@ -90,9 +90,9 @@
       }, {
         "name" : "$(By.xpath: //*[@id=\"__next\"]/header/div[2]/div[1]/div[1]/a[7]/div/span) exists()",
         "time" : {
-          "start" : 1794715823460,
-          "stop" : 1794715823474,
-          "duration" : 14
+          "start" : 1795321733621,
+          "stop" : 1795321733631,
+          "duration" : 10
         },
         "status" : "passed",
         "steps" : [ ],
@@ -112,8 +112,8 @@
     }, {
       "name" : "Then  Complete input with \" Como estas?\"",
       "time" : {
-        "start" : 1794715823477,
-        "stop" : 1794715823477,
+        "start" : 1795321733633,
+        "stop" : 1795321733633,
         "duration" : 0
       },
       "status" : "skipped",
@@ -127,8 +127,8 @@
     }, {
       "name" : "Then  Check Title and click play video",
       "time" : {
-        "start" : 1794715823477,
-        "stop" : 1794715823477,
+        "start" : 1795321733633,
+        "stop" : 1795321733633,
         "duration" : 0
       },
       "status" : "skipped",
@@ -142,8 +142,8 @@
     }, {
       "name" : "Then  Check the navigation and add Zipcode \"08223\"",
       "time" : {
-        "start" : 1794715823477,
-        "stop" : 1794715823477,
+        "start" : 1795321733633,
+        "stop" : 1795321733633,
         "duration" : 0
       },
       "status" : "skipped",
@@ -157,9 +157,9 @@
     }, {
       "name" : "Then  Check previous Steps for contracting",
       "time" : {
-        "start" : 1794715823477,
-        "stop" : 1794715823478,
-        "duration" : 1
+        "start" : 1795321733633,
+        "stop" : 1795321733633,
+        "duration" : 0
       },
       "status" : "skipped",
       "steps" : [ ],
@@ -172,8 +172,8 @@
     }, {
       "name" : "Then  Check previous Steps for contracting1",
       "time" : {
-        "start" : 1794715823478,
-        "stop" : 1794715823478,
+        "start" : 1795321733634,
+        "stop" : 1795321733634,
         "duration" : 0
       },
       "status" : "skipped",
@@ -187,8 +187,8 @@
     }, {
       "name" : "Then  Finish Shopping \"Sudo\"",
       "time" : {
-        "start" : 1794715823478,
-        "stop" : 1794715823478,
+        "start" : 1795321733634,
+        "stop" : 1795321733634,
         "duration" : 0
       },
       "status" : "skipped",
@@ -213,10 +213,10 @@
     "value" : "Telefonica2"
   }, {
     "name" : "host",
-    "value" : "runnervmccnms"
+    "value" : "runnervm0hi8g"
   }, {
     "name" : "thread",
-    "value" : "2555@runnervmccnms.main(1)"
+    "value" : "2334@runnervm0hi8g.main(1)"
   }, {
     "name" : "feature",
     "value" : "Check the Movistar.com"
@@ -259,6 +259,6 @@
     } ],
     "tags" : [ "Telefonica2" ]
   },
-  "source" : "39818a25e080e823.json",
+  "source" : "9c2e155b1ccf8146.json",
   "parameterValues" : [ ]
 }

@@ -9,13 +9,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "9013aa17af84e25d",
+      "uid" : "b3c4a96e7295b2b4",
       "status" : "broken",
-      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://www.xbox.com/es-ES/\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x572eaa5e7caa <unknown>\n#1 0x572ea9f1bcc5 <unknown>\n#2 0x572ea9f4f9d6 <unknown>\n#3 0x572ea9f4d894 <unknown>\n#4 0x572ea9f8e8da <unknown>\n#5 0x572ea9f58557 <unknown>\n#6 0x572ea9f5786e <unknown>\n#7 0x572ea9f58341 <unknown>\n#8 0x572eaa5aa79c <unknown>\n#9 0x572eaa5a8fcd <unknown>\n#10 0x572eaa593df5 <unknown>\n#11 0x572eaa5a9c0a <unknown>\n#12 0x572eaa57cb99 <unknown>\n#13 0x572eaa5d2318 <unknown>\n#14 0x572eaa5d24b5 <unknown>\n#15 0x572eaa5e6633 <unknown>\n#16 0x76ac530abe6b <unknown>\n#17 0x76ac5313f55c <unknown>\n",
+      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm0hi8g', ip: '10.1.0.246', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://www.xbox.com/es-ES/\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x57552c2c1caa <unknown>\n#1 0x57552bbf5cc5 <unknown>\n#2 0x57552bc299d6 <unknown>\n#3 0x57552bc27894 <unknown>\n#4 0x57552bc688da <unknown>\n#5 0x57552bc32557 <unknown>\n#6 0x57552bc3186e <unknown>\n#7 0x57552bc32341 <unknown>\n#8 0x57552c28479c <unknown>\n#9 0x57552c282fcd <unknown>\n#10 0x57552c26ddf5 <unknown>\n#11 0x57552c283c0a <unknown>\n#12 0x57552c256b99 <unknown>\n#13 0x57552c2ac318 <unknown>\n#14 0x57552c2ac4b5 <unknown>\n#15 0x57552c2c0633 <unknown>\n#16 0x7ec9494abdeb <unknown>\n#17 0x7ec94953f4dc <unknown>\n",
       "time" : {
-        "start" : 1794715814982,
-        "stop" : 1794715815241,
-        "duration" : 259
+        "start" : 1795321728718,
+        "stop" : 1795321728953,
+        "duration" : 235
       }
     } ]
   },
@@ -29,13 +29,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "cbb52ccc486c57f8",
+      "uid" : "ebf2df87745b4b0b",
       "status" : "failed",
       "statusDetails" : "expected:<-10> but was:<-9>",
       "time" : {
-        "start" : 1794715803986,
-        "stop" : 1794715804002,
-        "duration" : 16
+        "start" : 1795321722728,
+        "stop" : 1795321722739,
+        "duration" : 11
       }
     } ]
   },
@@ -49,12 +49,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "b199942eb7f8855b",
+      "uid" : "c16002572b88877e",
       "status" : "passed",
       "time" : {
-        "start" : 1794715837488,
-        "stop" : 1794715837490,
-        "duration" : 2
+        "start" : 1795321747050,
+        "stop" : 1795321747051,
+        "duration" : 1
       }
     } ]
   },
@@ -68,13 +68,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "371a4e8cb6ec95d7",
+      "uid" : "d8fefe22168bdb12",
       "status" : "failed",
       "statusDetails" : "Element not found {By.xpath: //*[@id='onetrust-pc-sdk']/div[3]/div[1]/div/button[1]}\nExpected: visible or transparent",
       "time" : {
-        "start" : 1794715830423,
-        "stop" : 1794715837474,
-        "duration" : 7051
+        "start" : 1795321740217,
+        "stop" : 1795321747040,
+        "duration" : 6823
       }
     } ]
   },
@@ -88,13 +88,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "e333b85c85476caa",
+      "uid" : "e73da9c0a190b5b9",
       "status" : "failed",
       "statusDetails" : "1 expectation failed.\nExpected status code <200> but was <429>.\n",
       "time" : {
-        "start" : 1794715837493,
-        "stop" : 1794715839253,
-        "duration" : 1760
+        "start" : 1795321747053,
+        "stop" : 1795321748797,
+        "duration" : 1744
       }
     } ]
   },
@@ -108,12 +108,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "61cfebfa43e3acb",
+      "uid" : "7ae441bebb6209ee",
       "status" : "passed",
       "time" : {
-        "start" : 1794715840835,
-        "stop" : 1794715841861,
-        "duration" : 1026
+        "start" : 1795321750170,
+        "stop" : 1795321751175,
+        "duration" : 1005
       }
     } ]
   },
@@ -127,13 +127,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "4f771122a2d70f73",
+      "uid" : "52a687e6db0dc583",
       "status" : "broken",
-      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://google.es\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5e9e4666bcaa <unknown>\n#1 0x5e9e45f9fcc5 <unknown>\n#2 0x5e9e45fd39d6 <unknown>\n#3 0x5e9e45fd1894 <unknown>\n#4 0x5e9e460128da <unknown>\n#5 0x5e9e45fdc557 <unknown>\n#6 0x5e9e45fdb86e <unknown>\n#7 0x5e9e45fdc341 <unknown>\n#8 0x5e9e4662e79c <unknown>\n#9 0x5e9e4662cfcd <unknown>\n#10 0x5e9e46617df5 <unknown>\n#11 0x5e9e4662dc0a <unknown>\n#12 0x5e9e46600b99 <unknown>\n#13 0x5e9e46656318 <unknown>\n#14 0x5e9e466564b5 <unknown>\n#15 0x5e9e4666a633 <unknown>\n#16 0x7119506abe6b <unknown>\n#17 0x71195073f55c <unknown>\n",
+      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm0hi8g', ip: '10.1.0.246', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://google.es\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x611088e35caa <unknown>\n#1 0x611088769cc5 <unknown>\n#2 0x61108879d9d6 <unknown>\n#3 0x61108879b894 <unknown>\n#4 0x6110887dc8da <unknown>\n#5 0x6110887a6557 <unknown>\n#6 0x6110887a586e <unknown>\n#7 0x6110887a6341 <unknown>\n#8 0x611088df879c <unknown>\n#9 0x611088df6fcd <unknown>\n#10 0x611088de1df5 <unknown>\n#11 0x611088df7c0a <unknown>\n#12 0x611088dcab99 <unknown>\n#13 0x611088e20318 <unknown>\n#14 0x611088e204b5 <unknown>\n#15 0x611088e34633 <unknown>\n#16 0x7985fb4abdeb <unknown>\n#17 0x7985fb53f4dc <unknown>\n",
       "time" : {
-        "start" : 1794715809064,
-        "stop" : 1794715814841,
-        "duration" : 5777
+        "start" : 1795321726288,
+        "stop" : 1795321728650,
+        "duration" : 2362
       }
     } ]
   },
@@ -147,13 +147,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "e874dd89e25ccad2",
+      "uid" : "b630493b9f1e577f",
       "status" : "broken",
       "statusDetails" : "Posición fuera de rango",
       "time" : {
-        "start" : 1794715839256,
-        "stop" : 1794715840833,
-        "duration" : 1577
+        "start" : 1795321748799,
+        "stop" : 1795321750169,
+        "duration" : 1370
       }
     } ]
   },
@@ -167,13 +167,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "39818a25e080e823",
+      "uid" : "9c2e155b1ccf8146",
       "status" : "failed",
       "statusDetails" : "Más servicios",
       "time" : {
-        "start" : 1794715815425,
-        "stop" : 1794715823479,
-        "duration" : 8054
+        "start" : 1795321729134,
+        "stop" : 1795321733634,
+        "duration" : 4500
       }
     } ]
   },
@@ -187,12 +187,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "46f8fe8403dbd983",
+      "uid" : "d10ceb6639dae670",
       "status" : "passed",
       "time" : {
-        "start" : 1794715837484,
-        "stop" : 1794715837486,
-        "duration" : 2
+        "start" : 1795321747047,
+        "stop" : 1795321747048,
+        "duration" : 1
       }
     } ]
   },
@@ -206,11 +206,11 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "aaef8719a7436061",
+      "uid" : "82e5798f88d26bac",
       "status" : "passed",
       "time" : {
-        "start" : 1794715837478,
-        "stop" : 1794715837479,
+        "start" : 1795321747043,
+        "stop" : 1795321747044,
         "duration" : 1
       }
     } ]
@@ -225,11 +225,11 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "3531a106f5636834",
+      "uid" : "2e2e1df6aa050cbf",
       "status" : "unknown",
       "time" : {
-        "start" : 1794715841862,
-        "stop" : 1794715841862,
+        "start" : 1795321751176,
+        "stop" : 1795321751176,
         "duration" : 0
       }
     } ]
@@ -244,13 +244,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "5d443a1c8d94ba91",
+      "uid" : "fbf307cf4da43a64",
       "status" : "broken",
-      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervmccnms', ip: '10.1.0.34', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1019-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://shopery.com\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x5667cb787caa <unknown>\n#1 0x5667cb0bbcc5 <unknown>\n#2 0x5667cb0ef9d6 <unknown>\n#3 0x5667cb0ed894 <unknown>\n#4 0x5667cb12e8da <unknown>\n#5 0x5667cb0f8557 <unknown>\n#6 0x5667cb0f786e <unknown>\n#7 0x5667cb0f8341 <unknown>\n#8 0x5667cb74a79c <unknown>\n#9 0x5667cb748fcd <unknown>\n#10 0x5667cb733df5 <unknown>\n#11 0x5667cb749c0a <unknown>\n#12 0x5667cb71cb99 <unknown>\n#13 0x5667cb772318 <unknown>\n#14 0x5667cb7724b5 <unknown>\n#15 0x5667cb786633 <unknown>\n#16 0x73c8e5eabe6b <unknown>\n#17 0x73c8e5f3f55c <unknown>\n",
+      "statusDetails" : "session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.\nBuild info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'\nSystem info: host: 'runnervm0hi8g', ip: '10.1.0.246', os.name: 'Linux', os.arch: 'amd64', os.version: '7.0.0-1020-azure', java.version: '11.0.33'\nDriver info: driver.version: SelenideDriver\nselenide.url: https://shopery.com\nselenide.baseUrl: http://localhost:8080\nremote stacktrace: #0 0x57cef8521caa <unknown>\n#1 0x57cef7e55cc5 <unknown>\n#2 0x57cef7e899d6 <unknown>\n#3 0x57cef7e87894 <unknown>\n#4 0x57cef7ec88da <unknown>\n#5 0x57cef7e92557 <unknown>\n#6 0x57cef7e9186e <unknown>\n#7 0x57cef7e92341 <unknown>\n#8 0x57cef84e479c <unknown>\n#9 0x57cef84e2fcd <unknown>\n#10 0x57cef84cddf5 <unknown>\n#11 0x57cef84e3c0a <unknown>\n#12 0x57cef84b6b99 <unknown>\n#13 0x57cef850c318 <unknown>\n#14 0x57cef850c4b5 <unknown>\n#15 0x57cef8520633 <unknown>\n#16 0x7e8a9e6abdeb <unknown>\n#17 0x7e8a9e73f4dc <unknown>\n",
       "time" : {
-        "start" : 1794715815249,
-        "stop" : 1794715815419,
-        "duration" : 170
+        "start" : 1795321728961,
+        "stop" : 1795321729129,
+        "duration" : 168
       }
     } ]
   },
@@ -264,11 +264,11 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "4d06765f453784bd",
+      "uid" : "b04197e5f6f7f43b",
       "status" : "passed",
       "time" : {
-        "start" : 1794715804094,
-        "stop" : 1794715804094,
+        "start" : 1795321722809,
+        "stop" : 1795321722809,
         "duration" : 0
       }
     } ]
@@ -283,12 +283,12 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "bc1e5bd3c75a3ad2",
+      "uid" : "1bf63a5dbb831d93",
       "status" : "failed",
       "statusDetails" : "expected:<200> but was:<199>",
       "time" : {
-        "start" : 1794715804097,
-        "stop" : 1794715804098,
+        "start" : 1795321722812,
+        "stop" : 1795321722813,
         "duration" : 1
       }
     } ]
@@ -303,13 +303,13 @@
       "total" : 1
     },
     "items" : [ {
-      "uid" : "2de81ee2f97a380b",
+      "uid" : "b9dae53079176231",
       "status" : "failed",
       "statusDetails" : ": expected: >= 1, actual: 0, collection: #res .g\nElements: []",
       "time" : {
-        "start" : 1794715823481,
-        "stop" : 1794715830419,
-        "duration" : 6938
+        "start" : 1795321733636,
+        "stop" : 1795321740214,
+        "duration" : 6578
       }
     } ]
   }
