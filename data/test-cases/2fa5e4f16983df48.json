@@ -1,11 +1,11 @@
 {
-  "uid" : "b04197e5f6f7f43b",
+  "uid" : "2fa5e4f16983df48",
   "name" : "sum",
   "fullName" : "BaseAllure.CalculatorTest.sum",
   "historyId" : "102e6c3f78ccf1fd2a7245fbb4c25433",
   "time" : {
-    "start" : 1795321722809,
-    "stop" : 1795321722809,
+    "start" : 1795928145308,
+    "stop" : 1795928145308,
     "duration" : 0
   },
   "status" : "passed",
@@ -26,10 +26,10 @@
     "value" : "BaseAllure.CalculatorTest"
   }, {
     "name" : "host",
-    "value" : "runnervm0hi8g"
+    "value" : "ip-10-0-129-122"
   }, {
     "name" : "thread",
-    "value" : "2279@runnervm0hi8g.main(1)"
+    "value" : "2454@ip-10-0-129-122.main(1)"
   }, {
     "name" : "framework",
     "value" : "junit4"
@@ -50,6 +50,6 @@
     "categories" : [ ],
     "tags" : [ ]
   },
-  "source" : "b04197e5f6f7f43b.json",
+  "source" : "2fa5e4f16983df48.json",
   "parameterValues" : [ ]
 }

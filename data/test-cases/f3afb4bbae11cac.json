@@ -1,20 +1,20 @@
 {
-  "uid" : "7ae441bebb6209ee",
+  "uid" : "f3afb4bbae11cac",
   "name" : "Rest Call GET",
   "fullName" : "RestCall basics: Rest Call GET",
   "historyId" : "617eb2642f4554cb773251ee52a4e00d",
   "time" : {
-    "start" : 1795321750170,
-    "stop" : 1795321751175,
-    "duration" : 1005
+    "start" : 1795928181942,
+    "stop" : 1795928182680,
+    "duration" : 738
   },
   "status" : "passed",
   "flaky" : false,
   "beforeStages" : [ {
     "name" : "Hooks.setup()",
     "time" : {
-      "start" : 1795321750171,
-      "stop" : 1795321750171,
+      "start" : 1795928181942,
+      "stop" : 1795928181942,
       "duration" : 0
     },
     "status" : "passed",
@@ -31,9 +31,9 @@
     "steps" : [ {
       "name" : "Given  Ik succesvol een REST call verstuur met de methode GET",
       "time" : {
-        "start" : 1795321750171,
-        "stop" : 1795321751175,
-        "duration" : 1004
+        "start" : 1795928181942,
+        "stop" : 1795928182680,
+        "duration" : 738
       },
       "status" : "passed",
       "steps" : [ ],
@@ -54,10 +54,10 @@
   "afterStages" : [ ],
   "labels" : [ {
     "name" : "host",
-    "value" : "runnervm0hi8g"
+    "value" : "ip-10-0-129-122"
   }, {
     "name" : "thread",
-    "value" : "2334@runnervm0hi8g.main(1)"
+    "value" : "2507@ip-10-0-129-122.main(1)"
   }, {
     "name" : "feature",
     "value" : "RestCall basics"
@@ -96,6 +96,6 @@
     "categories" : [ ],
     "tags" : [ ]
   },
-  "source" : "7ae441bebb6209ee.json",
+  "source" : "f3afb4bbae11cac.json",
   "parameterValues" : [ ]
 }
