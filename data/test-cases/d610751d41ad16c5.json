@@ -1,11 +1,11 @@
 {
-  "uid" : "91f3846d4b3cbfe0",
+  "uid" : "d610751d41ad16c5",
   "name" : "Sum of two",
   "fullName" : "Just a simple demo: Sum of two",
-  "historyId" : "7b561028d4c8062544e6a0b46c0a3ee4",
+  "historyId" : "95129e058acb24a3e0368a578925d9cb",
   "time" : {
-    "start" : 1795928179415,
-    "stop" : 1795928179416,
+    "start" : 1796533903510,
+    "stop" : 1796533903511,
     "duration" : 1
   },
   "status" : "passed",
@@ -13,8 +13,8 @@
   "beforeStages" : [ {
     "name" : "Hooks.setup()",
     "time" : {
-      "start" : 1795928179415,
-      "stop" : 1795928179415,
+      "start" : 1796533903510,
+      "stop" : 1796533903510,
       "duration" : 0
     },
     "status" : "passed",
@@ -29,11 +29,11 @@
   "testStage" : {
     "status" : "passed",
     "steps" : [ {
-      "name" : "Given  number 1 and number 2",
+      "name" : "Given  number 2 and number 4",
       "time" : {
-        "start" : 1795928179415,
-        "stop" : 1795928179415,
-        "duration" : 0
+        "start" : 1796533903510,
+        "stop" : 1796533903511,
+        "duration" : 1
       },
       "status" : "passed",
       "steps" : [ ],
@@ -46,8 +46,8 @@
     }, {
       "name" : "When  the numbers are added together",
       "time" : {
-        "start" : 1795928179415,
-        "stop" : 1795928179415,
+        "start" : 1796533903511,
+        "stop" : 1796533903511,
         "duration" : 0
       },
       "status" : "passed",
@@ -59,10 +59,10 @@
       "shouldDisplayMessage" : false,
       "hasContent" : false
     }, {
-      "name" : "Then  the sum must be equal to 3",
+      "name" : "Then  the sum must be equal to 6",
       "time" : {
-        "start" : 1795928179415,
-        "stop" : 1795928179415,
+        "start" : 1796533903511,
+        "stop" : 1796533903511,
         "duration" : 0
       },
       "status" : "passed",
@@ -84,10 +84,10 @@
   "afterStages" : [ ],
   "labels" : [ {
     "name" : "host",
-    "value" : "ip-10-0-129-122"
+    "value" : "runnervm5g69j"
   }, {
     "name" : "thread",
-    "value" : "2507@ip-10-0-129-122.main(1)"
+    "value" : "2331@runnervm5g69j.main(1)"
   }, {
     "name" : "feature",
     "value" : "Just a simple demo"
@@ -118,13 +118,13 @@
   } ],
   "parameters" : [ {
     "name" : "a",
-    "value" : "1"
-  }, {
-    "name" : "b",
     "value" : "2"
   }, {
+    "name" : "b",
+    "value" : "4"
+  }, {
     "name" : "c",
-    "value" : "3"
+    "value" : "6"
   } ],
   "links" : [ ],
   "hidden" : false,
@@ -135,6 +135,6 @@
     "categories" : [ ],
     "tags" : [ ]
   },
-  "source" : "91f3846d4b3cbfe0.json",
-  "parameterValues" : [ "1", "2", "3" ]
+  "source" : "d610751d41ad16c5.json",
+  "parameterValues" : [ "2", "4", "6" ]
 }
