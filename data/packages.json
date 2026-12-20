@@ -4,37 +4,37 @@
     "name" : "BaseAllure",
     "children" : [ {
       "name" : "subtract",
-      "uid" : "8ef928d98c11595f",
+      "uid" : "85f68b2b5d5464e7",
       "parentUid" : "7f9aed884c78bbbdb57c7416f106639e",
       "status" : "failed",
       "time" : {
-        "start" : 1796533867390,
-        "stop" : 1796533867406,
-        "duration" : 16
+        "start" : 1797735955456,
+        "stop" : 1797735955470,
+        "duration" : 14
       },
       "flaky" : false,
       "parameters" : [ ]
     }, {
       "name" : "sum",
-      "uid" : "8f1e2cfea7d1a4d7",
+      "uid" : "cc2934f308e3da8f",
       "parentUid" : "7f9aed884c78bbbdb57c7416f106639e",
       "status" : "passed",
       "time" : {
-        "start" : 1796533867490,
-        "stop" : 1796533867491,
-        "duration" : 1
+        "start" : 1797735955537,
+        "stop" : 1797735955537,
+        "duration" : 0
       },
       "flaky" : false,
       "parameters" : [ ]
     }, {
       "name" : "multiply",
-      "uid" : "7c304927f1bc5297",
+      "uid" : "4a2a12515ac68582",
       "parentUid" : "7f9aed884c78bbbdb57c7416f106639e",
       "status" : "failed",
       "time" : {
-        "start" : 1796533867493,
-        "stop" : 1796533867495,
-        "duration" : 2
+        "start" : 1797735955540,
+        "stop" : 1797735955541,
+        "duration" : 1
       },
       "flaky" : false,
       "parameters" : [ ]
@@ -46,49 +46,49 @@
       "name" : "Check the HomePage",
       "children" : [ {
         "name" : "user can search XBOX",
-        "uid" : "84b0c5f27cb3208a",
+        "uid" : "129bb3a594ed957c",
         "parentUid" : "2e26fd8cc5a47c4a61c229e3539f8c0b",
         "status" : "broken",
         "time" : {
-          "start" : 1796533871190,
-          "stop" : 1796533877930,
-          "duration" : 6740
+          "start" : 1797735959288,
+          "stop" : 1797735965482,
+          "duration" : 6194
         },
         "flaky" : false,
         "parameters" : [ ]
       }, {
         "name" : "user can search XBOX",
-        "uid" : "d0fb3a4e4f866438",
+        "uid" : "25f151c2f89c2b8",
         "parentUid" : "2e26fd8cc5a47c4a61c229e3539f8c0b",
         "status" : "broken",
         "time" : {
-          "start" : 1796533878059,
-          "stop" : 1796533878322,
-          "duration" : 263
+          "start" : 1797735965546,
+          "stop" : 1797735965776,
+          "duration" : 230
         },
         "flaky" : false,
         "parameters" : [ ]
       }, {
         "name" : "user can search Shopery",
-        "uid" : "99973a959f3b3c1f",
+        "uid" : "2235dc884af76df1",
         "parentUid" : "2e26fd8cc5a47c4a61c229e3539f8c0b",
         "status" : "broken",
         "time" : {
-          "start" : 1796533878332,
-          "stop" : 1796533878616,
-          "duration" : 284
+          "start" : 1797735965783,
+          "stop" : 1797735965960,
+          "duration" : 177
         },
         "flaky" : false,
         "parameters" : [ ]
       }, {
         "name" : "user can search Shopery",
-        "uid" : "13c2568181fccf57",
+        "uid" : "491e164e0266c864",
         "parentUid" : "2e26fd8cc5a47c4a61c229e3539f8c0b",
         "status" : "failed",
         "time" : {
-          "start" : 1796533889219,
-          "stop" : 1796533896291,
-          "duration" : 7072
+          "start" : 1797735974526,
+          "stop" : 1797735980348,
+          "duration" : 5822
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -98,13 +98,13 @@
       "name" : "Check the Movistar.com",
       "children" : [ {
         "name" : "user can navigate and search results on Movistar.com",
-        "uid" : "5cd56fd08c8388ee",
+        "uid" : "27543ba82c0d947b",
         "parentUid" : "8a8a856c0a4cf3a0da1bf86acf7c4435",
         "status" : "failed",
         "time" : {
-          "start" : 1796533878623,
-          "stop" : 1796533889217,
-          "duration" : 10594
+          "start" : 1797735965967,
+          "stop" : 1797735974524,
+          "duration" : 8557
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -114,13 +114,13 @@
       "name" : "Check the www.telefonica.com",
       "children" : [ {
         "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
-        "uid" : "38516c77ed98de31",
+        "uid" : "741f5e94a143b47f",
         "parentUid" : "1d657218c10574d40f2493d26ba6b5c0",
         "status" : "failed",
         "time" : {
-          "start" : 1796533896294,
-          "stop" : 1796533903497,
-          "duration" : 7203
+          "start" : 1797735980351,
+          "stop" : 1797735986811,
+          "duration" : 6460
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -130,36 +130,36 @@
       "name" : "Just a simple demo",
       "children" : [ {
         "name" : "Sum of two",
-        "uid" : "21bd28ea4fedb589",
+        "uid" : "aa63fb37d2b64b0d",
         "parentUid" : "04713fe1639e6c0efe15347d1f6dcf47",
         "status" : "passed",
         "time" : {
-          "start" : 1796533903501,
-          "stop" : 1796533903502,
-          "duration" : 1
+          "start" : 1797735986814,
+          "stop" : 1797735986816,
+          "duration" : 2
         },
         "flaky" : false,
         "parameters" : [ ]
       }, {
         "name" : "Sum of two",
-        "uid" : "2386fd27f7a4ec97",
+        "uid" : "552ebbaebf16e92c",
         "parentUid" : "04713fe1639e6c0efe15347d1f6dcf47",
         "status" : "passed",
         "time" : {
-          "start" : 1796533903506,
-          "stop" : 1796533903508,
-          "duration" : 2
+          "start" : 1797735986819,
+          "stop" : 1797735986820,
+          "duration" : 1
         },
         "flaky" : false,
         "parameters" : [ "1", "2", "3" ]
       }, {
         "name" : "Sum of two",
-        "uid" : "d610751d41ad16c5",
+        "uid" : "36b7f5eb8dc20a08",
         "parentUid" : "04713fe1639e6c0efe15347d1f6dcf47",
         "status" : "passed",
         "time" : {
-          "start" : 1796533903510,
-          "stop" : 1796533903511,
+          "start" : 1797735986822,
+          "stop" : 1797735986823,
           "duration" : 1
         },
         "flaky" : false,
@@ -170,13 +170,13 @@
       "name" : "Google Api books",
       "children" : [ {
         "name" : "User calls web service to get a book by it's ISBN",
-        "uid" : "65577b6a8eaecae0",
+        "uid" : "9304f66857bee81d",
         "parentUid" : "ec498f050be1beb4b6e817bacc9406b6",
         "status" : "failed",
         "time" : {
-          "start" : 1796533903514,
-          "stop" : 1796533904997,
-          "duration" : 1483
+          "start" : 1797735986825,
+          "stop" : 1797735988092,
+          "duration" : 1267
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -186,13 +186,13 @@
       "name" : "Google Search",
       "children" : [ {
         "name" : "Search on Google",
-        "uid" : "92591d550c342689",
+        "uid" : "1b0cddef9f4e81fb",
         "parentUid" : "5aacbbb2b3cdead668428c9af6fac1e8",
         "status" : "broken",
         "time" : {
-          "start" : 1796533904999,
-          "stop" : 1796533906485,
-          "duration" : 1486
+          "start" : 1797735988095,
+          "stop" : 1797735989356,
+          "duration" : 1261
         },
         "flaky" : false,
         "parameters" : [ ]
@@ -202,25 +202,25 @@
       "name" : "RestCall basics",
       "children" : [ {
         "name" : "Rest Call GET",
-        "uid" : "8e91ee65b94039ad",
+        "uid" : "e99881ad3c5bbbb8",
         "parentUid" : "989063bac398cf6b1df114ec0fb1e14f",
         "status" : "passed",
         "time" : {
-          "start" : 1796533906487,
-          "stop" : 1796533907205,
-          "duration" : 718
+          "start" : 1797735989357,
+          "stop" : 1797735990519,
+          "duration" : 1162
         },
         "flaky" : false,
         "parameters" : [ ]
       }, {
         "name" : "Rest Call POST",
-        "uid" : "3d747ea55a5df443",
+        "uid" : "fa505f8bbc2586b1",
         "parentUid" : "989063bac398cf6b1df114ec0fb1e14f",
         "status" : "unknown",
         "time" : {
-          "start" : 1796533907206,
-          "stop" : 1796533907206,
-          "duration" : 0
+          "start" : 1797735990520,
+          "stop" : 1797735990521,
+          "duration" : 1
         },
         "flaky" : false,
         "parameters" : [ ]
