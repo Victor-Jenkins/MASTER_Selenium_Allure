@@ -1,12 +1,12 @@
 {
-  "uid" : "fa505f8bbc2586b1",
+  "uid" : "22d88786e10613b4",
   "name" : "Rest Call POST",
   "fullName" : "RestCall basics: Rest Call POST",
   "historyId" : "6a9b125503af5ea445f7c75facd9435",
   "time" : {
-    "start" : 1797735990520,
-    "stop" : 1797735990521,
-    "duration" : 1
+    "start" : 1798343183534,
+    "stop" : 1798343183534,
+    "duration" : 0
   },
   "status" : "unknown",
   "flaky" : false,
@@ -17,7 +17,7 @@
     "value" : "runnervmee2he"
   }, {
     "name" : "thread",
-    "value" : "2250@runnervmee2he.main(1)"
+    "value" : "2245@runnervmee2he.main(1)"
   }, {
     "name" : "feature",
     "value" : "RestCall basics"
@@ -56,6 +56,6 @@
     "categories" : [ ],
     "tags" : [ ]
   },
-  "source" : "fa505f8bbc2586b1.json",
+  "source" : "22d88786e10613b4.json",
   "parameterValues" : [ ]
 }

@@ -1,161 +1,161 @@
 [ {
-  "uid" : "85f68b2b5d5464e7",
-  "name" : "subtract",
-  "time" : {
-    "start" : 1797735955456,
-    "stop" : 1797735955470,
-    "duration" : 14
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "25f151c2f89c2b8",
+  "uid" : "14720c8232964bfc",
   "name" : "user can search XBOX",
   "time" : {
-    "start" : 1797735965546,
-    "stop" : 1797735965776,
-    "duration" : 230
+    "start" : 1798343157676,
+    "stop" : 1798343157948,
+    "duration" : 272
   },
   "status" : "broken",
   "severity" : "normal"
 }, {
-  "uid" : "9304f66857bee81d",
-  "name" : "User calls web service to get a book by it's ISBN",
-  "time" : {
-    "start" : 1797735986825,
-    "stop" : 1797735988092,
-    "duration" : 1267
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "e99881ad3c5bbbb8",
-  "name" : "Rest Call GET",
-  "time" : {
-    "start" : 1797735989357,
-    "stop" : 1797735990519,
-    "duration" : 1162
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "129bb3a594ed957c",
-  "name" : "user can search XBOX",
-  "time" : {
-    "start" : 1797735959288,
-    "stop" : 1797735965482,
-    "duration" : 6194
-  },
-  "status" : "broken",
-  "severity" : "normal"
-}, {
-  "uid" : "aa63fb37d2b64b0d",
-  "name" : "Sum of two",
-  "time" : {
-    "start" : 1797735986814,
-    "stop" : 1797735986816,
-    "duration" : 2
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "552ebbaebf16e92c",
-  "name" : "Sum of two",
-  "time" : {
-    "start" : 1797735986819,
-    "stop" : 1797735986820,
-    "duration" : 1
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "fa505f8bbc2586b1",
-  "name" : "Rest Call POST",
-  "time" : {
-    "start" : 1797735990520,
-    "stop" : 1797735990521,
-    "duration" : 1
-  },
-  "status" : "unknown",
-  "severity" : "normal"
-}, {
-  "uid" : "4a2a12515ac68582",
-  "name" : "multiply",
-  "time" : {
-    "start" : 1797735955540,
-    "stop" : 1797735955541,
-    "duration" : 1
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "36b7f5eb8dc20a08",
-  "name" : "Sum of two",
-  "time" : {
-    "start" : 1797735986822,
-    "stop" : 1797735986823,
-    "duration" : 1
-  },
-  "status" : "passed",
-  "severity" : "normal"
-}, {
-  "uid" : "2235dc884af76df1",
-  "name" : "user can search Shopery",
-  "time" : {
-    "start" : 1797735965783,
-    "stop" : 1797735965960,
-    "duration" : 177
-  },
-  "status" : "broken",
-  "severity" : "normal"
-}, {
-  "uid" : "cc2934f308e3da8f",
+  "uid" : "2dc15669cdcc0bd7",
   "name" : "sum",
   "time" : {
-    "start" : 1797735955537,
-    "stop" : 1797735955537,
+    "start" : 1798343148430,
+    "stop" : 1798343148430,
     "duration" : 0
   },
   "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "491e164e0266c864",
+  "uid" : "e3a89db45d623d",
   "name" : "user can search Shopery",
   "time" : {
-    "start" : 1797735974526,
-    "stop" : 1797735980348,
-    "duration" : 5822
+    "start" : 1798343166362,
+    "stop" : 1798343173198,
+    "duration" : 6836
   },
   "status" : "failed",
   "severity" : "normal"
 }, {
-  "uid" : "741f5e94a143b47f",
-  "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
+  "uid" : "3298c0e78c4b13f6",
+  "name" : "Sum of two",
   "time" : {
-    "start" : 1797735980351,
-    "stop" : 1797735986811,
-    "duration" : 6460
+    "start" : 1798343179738,
+    "stop" : 1798343179740,
+    "duration" : 2
   },
-  "status" : "failed",
+  "status" : "passed",
   "severity" : "normal"
 }, {
-  "uid" : "27543ba82c0d947b",
-  "name" : "user can navigate and search results on Movistar.com",
+  "uid" : "20da068697c8b152",
+  "name" : "user can search Shopery",
   "time" : {
-    "start" : 1797735965967,
-    "stop" : 1797735974524,
-    "duration" : 8557
-  },
-  "status" : "failed",
-  "severity" : "normal"
-}, {
-  "uid" : "1b0cddef9f4e81fb",
-  "name" : "Search on Google",
-  "time" : {
-    "start" : 1797735988095,
-    "stop" : 1797735989356,
-    "duration" : 1261
+    "start" : 1798343157955,
+    "stop" : 1798343158122,
+    "duration" : 167
   },
   "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "22d88786e10613b4",
+  "name" : "Rest Call POST",
+  "time" : {
+    "start" : 1798343183534,
+    "stop" : 1798343183534,
+    "duration" : 0
+  },
+  "status" : "unknown",
+  "severity" : "normal"
+}, {
+  "uid" : "1c481fcfbf8eb921",
+  "name" : "user can navigate and search results on Movistar.com",
+  "time" : {
+    "start" : 1798343158127,
+    "stop" : 1798343166359,
+    "duration" : 8232
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "c37f2d986a1b1d5c",
+  "name" : "User calls web service to get a book by it's ISBN",
+  "time" : {
+    "start" : 1798343179743,
+    "stop" : 1798343180976,
+    "duration" : 1233
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "e6707d21d8986c28",
+  "name" : "Rest Call GET",
+  "time" : {
+    "start" : 1798343182363,
+    "stop" : 1798343183533,
+    "duration" : 1170
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "eddc361a9eb0601f",
+  "name" : "Sum of two",
+  "time" : {
+    "start" : 1798343179728,
+    "stop" : 1798343179729,
+    "duration" : 1
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "30318311beb4706c",
+  "name" : "multiply",
+  "time" : {
+    "start" : 1798343148433,
+    "stop" : 1798343148434,
+    "duration" : 1
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "44e8d6f38f50d7d7",
+  "name" : "Search on Google",
+  "time" : {
+    "start" : 1798343180978,
+    "stop" : 1798343182361,
+    "duration" : 1383
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "64544be6bcfa72af",
+  "name" : "user can search XBOX",
+  "time" : {
+    "start" : 1798343151592,
+    "stop" : 1798343157608,
+    "duration" : 6016
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "d782f4158287c816",
+  "name" : "user can navigate and search results in responsive mobile mode on www.telefonica.com",
+  "time" : {
+    "start" : 1798343173201,
+    "stop" : 1798343179724,
+    "duration" : 6523
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "ade8e148058b7455",
+  "name" : "subtract",
+  "time" : {
+    "start" : 1798343148339,
+    "stop" : 1798343148350,
+    "duration" : 11
+  },
+  "status" : "failed",
+  "severity" : "normal"
+}, {
+  "uid" : "26f23c5b658e79ff",
+  "name" : "Sum of two",
+  "time" : {
+    "start" : 1798343179735,
+    "stop" : 1798343179736,
+    "duration" : 1
+  },
+  "status" : "passed",
   "severity" : "normal"
 } ]
